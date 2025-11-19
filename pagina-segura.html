@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Segura - Meu App Firebase</title>
+    <link rel="stylesheet" href="pagiansegura.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Bem-vindo à área de Acesso!</h1>
+        <p class="PP">Olá, <strong id="userEmailDisplay"></strong>! Você está logado com sucesso.</p>
+
+        
+        <p id="message" class="message"></p>
+
+         <button  > <a   class="a"     href="/pagina principal/waafw00f.html">Visitar nossa pagina</a> </button> 
+
+        <button id="logoutButton">Sair da Conta</button>
+    </div>
+
+    <!-- Inclua o SDK do Firebase E SEU SCRIPT DE AUTENTICAÇÃO -->
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+    <script src="firebase.js"></script>
+
+    <script>
+        // Lógica específica desta página para interagir com auth.js
+        document.getElementById('logoutButton').addEventListener('click', async () => {
+            await window.logoutUser();
+        });
+    </script>
+</body>
+</html>
+

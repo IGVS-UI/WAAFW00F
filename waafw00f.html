@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="WAFW00F - Sua rede de segurança digital no piloto automático">
+    <title>WAFW00F - Segurança Cibernética Inteligente</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- ========================================
+         HEADER E NAVEGAÇÃO
+         ======================================== -->
+
+    <header>
+        <div class="header-container">
+            <div class="logo">WAFW00F</div>
+            
+            <nav>
+                <a href="#about" data-i18n="nav-about">Início</a>
+                <a href="#features" data-i18n="nav-features">O que é</a>
+                <a href="#how-works" data-i18n="nav-works">Para que serve</a>
+            </nav>
+            
+            <div class="header-buttons">
+                <button class="translate-btn" id="translateBtn" title="Traduzir">
+                    <svg class="icon" viewBox="0 0 24 24">
+                        <path d="M12.87 15.07l-2.54-2.51.03-.03c1.74-1.94 2.98-4.17 3.71-6.53H17V4h-7V2H8v2H1v1.99h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"/>
+                    </svg>
+                </button>
+                
+                <button class="theme-toggle" id="themeToggle" title="Modo escuro">
+                    <svg class="icon" viewBox="0 0 24 24">
+                        <path d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"/>
+                    </svg>
+                </button>
+                
+                <button class="account-btn" title="Conta">
+                    <svg class="icon" viewBox="0 0 24 24">
+                        <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========================================
+         SEÇÃO HERO (PRINCIPAL)
+         ======================================== -->
+
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 data-i18n="hero-title">Cyber Security</h1>
+                <p data-i18n="hero-subtitle">Sua rede de segurança digital no piloto automático. Inteligência artificial aplicada em segurança, sem barulho.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" data-i18n="btn-try">Experimentar WAFW00F</button>
+                    <button class="btn btn-secondary" data-i18n="btn-learn">Saber Mais</button>
+                </div>
+            </div>
+            
+            <div class="hero-robot">
+                <div class="robot-container" id="robot">
+                    <svg viewBox="0 0 200 300" class="robot" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="50" y="80" width="100" height="120" rx="10" fill="none" stroke="url(#gradient)" stroke-width="2" class="robot-body"/>
+                        <circle cx="100" cy="40" r="25" fill="none" stroke="url(#gradient)" stroke-width="2" class="robot-head"/>
+                        <circle cx="90" cy="35" r="4" fill="#667eea" class="robot-eyes" id="eyeLeft"/>
+                        <circle cx="110" cy="35" r="4" fill="#667eea" class="robot-eyes" id="eyeRight"/>
+                        <rect x="65" y="100" width="70" height="50" rx="5" fill="none" stroke="url(#gradient)" stroke-width="1.5" class="robot-screen"/>
+                        <line x1="75" y1="110" x2="125" y2="110" stroke="url(#gradient)" stroke-width="1" opacity="0.5"/>
+                        <line x1="75" y1="120" x2="125" y2="120" stroke="url(#gradient)" stroke-width="1" opacity="0.5"/>
+                        <line x1="75" y1="130" x2="125" y2="130" stroke="url(#gradient)" stroke-width="1" opacity="0.5"/>
+                        <line x1="50" y1="110" x2="20" y2="100" stroke="url(#gradient)" stroke-width="3" class="robot-arms" id="armLeft" stroke-linecap="round"/>
+                        <line x1="150" y1="110" x2="180" y2="100" stroke="url(#gradient)" stroke-width="3" class="robot-arms" id="armRight" stroke-linecap="round"/>
+                        <line x1="75" y1="200" x2="75" y2="240" stroke="url(#gradient)" stroke-width="2" stroke-linecap="round"/>
+                        <line x1="125" y1="200" x2="125" y2="240" stroke="url(#gradient)" stroke-width="2" stroke-linecap="round"/>
+                        <circle cx="75" cy="245" r="4" fill="url(#gradient)"/>
+                        <circle cx="125" cy="245" r="4" fill="url(#gradient)"/>
+                        <defs>
+                            <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SEÇÃO ABOUT - O QUE É WAFW00F
+         ======================================== -->
+
+    <section class="section about-section" id="about">
+        <h2 class="section-title" data-i18n="about-title">O que é WAFW00F?</h2>
+        <p class="section-subtitle" data-i18n="about-subtitle">Em uma era onde as ameaças são constantes e em evolução, acreditamos que seu sistema de defesa deve ser tão dinâmico quanto elas.</p>
+        
+        <div class="cards-grid">
+            <div class="card">
+                <div class="card-icon">🛡️</div>
+                <h3 data-i18n="about-card1-title">Segurança Avançada</h3>
+                <p data-i18n="about-card1-text">WAFW00F é um identificador de Firewall de Aplicação Web (WAF). Detecta e identifica diferentes tipos de firewalls para melhorar sua estratégia de segurança.</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">🤖</div>
+                <h3 data-i18n="about-card2-title">Baseado em IA</h3>
+                <p data-i18n="about-card2-text">Utiliza modelos de aprendizado de máquina para identificar padrões e comportamentos de WAFs com alta precisão e baixas taxas de falso positivo.</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">⚡</div>
+                <h3 data-i18n="about-card3-title">Detecção Rápida</h3>
+                <p data-i18n="about-card3-text">Com algoritmos otimizados e processamento paralelo, WAFW00F pode identificar WAFs em segundos, não horas.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SEÇÃO FEATURES - RECURSOS PRINCIPAIS
+         ======================================== -->
+
+    <section class="section features-section" id="features">
+        <h2 class="section-title" data-i18n="features-title">Recursos Principais</h2>
+        <p class="section-subtitle" data-i18n="features-subtitle">Funcionalidades que fazem WAFW00F ser a solução mais completa do mercado</p>
+        
+        <div class="cards-grid">
+            <div class="card">
+                <div class="card-icon">🔍</div>
+                <h3 data-i18n="features-card1-title">Detecção em Tempo Real</h3>
+                <p data-i18n="features-card1-text">Monitora e identifica WAFs continuamente, permitindo que você sempre saiba qual tecnologia está protegendo seu alvo.</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">📊</div>
+                <h3 data-i18n="features-card2-title">Análise Detalhada</h3>
+                <p data-i18n="features-card2-text">Fornece relatórios completos com informações técnicas sobre o WAF detectado, seus pontos fortes e fracos.</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">🔗</div>
+                <h3 data-i18n="features-card3-title">Integração Fácil</h3>
+                <p data-i18n="features-card3-text">API simples e documentada, permitindo integração rápida com suas ferramentas de teste de penetração e segurança.</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">🌐</div>
+                <h3 data-i18n="features-card4-title">Cobertura Global</h3>
+                <p data-i18n="features-card4-text">Identifica mais de 35 diferentes tipos de WAF, desde os mais populares até tecnologias especializadas.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SEÇÃO HOW IT WORKS - COMO FUNCIONA
+         ======================================== -->
+
+    <section class="section how-it-works-section" id="how-works">
+        <h2 class="section-title" data-i18n="howitworks-title">Como Funciona</h2>
+        <p class="section-subtitle" data-i18n="howitworks-subtitle">Um processo simples, mas poderoso, em 4 etapas</p>
+        
+        <div class="cards-grid">
+            <div class="card">
+                <div class="card-icon">1️⃣</div>
+                <h3 data-i18n="howitworks-card1-title">Enviar Requisição</h3>
+                <p data-i18n="howitworks-card1-text">Você envia uma requisição HTTP para o alvo que deseja analisar, contendo os parâmetros de teste.</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">2️⃣</div>
+                <h3 data-i18n="howitworks-card2-title">Analisar Resposta</h3>
+                <p data-i18n="howitworks-card2-text">WAFW00F analisa a resposta do servidor, verificando cabeçalhos, conteúdo e características específicas.</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">3️⃣</div>
+                <h3 data-i18n="howitworks-card3-title">Comparar Padrões</h3>
+                <p data-i18n="howitworks-card3-text">Compara os dados coletados com assinaturas conhecidas de diferentes WAFs em sua base de dados.</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">4️⃣</div>
+                <h3 data-i18n="howitworks-card4-title">Identificar WAF</h3>
+                <p data-i18n="howitworks-card4-text">Identifica o WAF com alta precisão e fornece informações detalhadas sobre a tecnologia detectada.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SEÇÃO STATS - ESTATÍSTICAS
+         ======================================== -->
+
+    <section class="section stats-section">
+        <h2 class="section-title" data-i18n="stats-title">Números que Falam</h2>
+        
+        <div class="stats-grid">
+            <div class="stat-item">
+                <div class="stat-number">1.2M+</div>
+                <div class="stat-label" data-i18n="stats-label1">Ataques Bloqueados no Ano Passado</div>
+            </div>
+            
+            <div class="stat-item">
+                <div class="stat-number">30 sec</div>
+                <div class="stat-label" data-i18n="stats-label2">Tempo Médio de Resposta</div>
+            </div>
+            
+            <div class="stat-item">
+                <div class="stat-number">20+</div>
+                <div class="stat-label" data-i18n="stats-label3">Integrações de Segurança</div>
+            </div>
+            
+            <div class="stat-item">
+                <div class="stat-number">99.98%</div>
+                <div class="stat-label" data-i18n="stats-label4">Taxa de Detecção Precisa</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SEÇÃO USE CASES - CASOS DE USO
+         ======================================== -->
+
+    <section class="section use-cases-section">
+        <h2 class="section-title" data-i18n="usecases-title">Casos de Uso</h2>
+        <p class="section-subtitle" data-i18n="usecases-subtitle">Veja como WAFW00F é usado em diferentes cenários</p>
+        
+        <div class="cards-grid">
+            <div class="card">
+                <div class="card-icon">🏢</div>
+                <h3 data-i18n="usecases-card1-title">Empresas de Segurança</h3>
+                <p data-i18n="usecases-card1-text">Equipes de segurança usam WAFW00F para reconhecimento e bypass de WAFs durante testes de penetração.</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">🔐</div>
+                <h3 data-i18n="usecases-card2-title">Pentesting</h3>
+                <p data-i18n="usecases-card2-text">Profissionais de teste de penetração identificam qual WAF está em uso antes de desenvolver estratégias de teste.</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">🎓</div>
+                <h3 data-i18n="usecases-card3-title">Educação em Segurança</h3>
+                <p data-i18n="usecases-card3-text">Usado em treinamentos e cursos de segurança para ensinar sobre detecção de WAFs e técnicas de bypass.</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">🛠️</div>
+                <h3 data-i18n="usecases-card4-title">DevSecOps</h3>
+                <p data-i18n="usecases-card4-text">Integrado em pipelines de CI/CD para validação contínua de arquitetura de segurança.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SEÇÃO INSTALLATION - INSTALAÇÃO
+         ======================================== -->
+
+    <section class="section installation-section">
+        <h2 class="section-title" data-i18n="installation-title">Como Instalar e Usar</h2>
+        <p class="section-subtitle" data-i18n="installation-subtitle">Primeiros passos com WAFW00F</p>
+        
+        <div class="cards-grid">
+            <div class="card">
+                <h3 data-i18n="installation-card1-title">1. Instalação via pip</h3>
+                <div class="code-block">
+                    pip install wafw00f
+                </div>
+            </div>
+            
+            <div class="card">
+                <h3 data-i18n="installation-card2-title">2. Verificar WAF</h3>
+                <div class="code-block">
+                    wafw00f https://exemplo.com
+                </div>
+            </div>
+            
+            <div class="card">
+                <h3 data-i18n="installation-card3-title">3. Modo Agressivo</h3>
+                <div class="code-block">
+                    wafw00f -a https://exemplo.com
+                </div>
+            </div>
+            
+            <div class="card">
+                <h3 data-i18n="installation-card4-title">4. Salvar Resultado</h3>
+                <div class="code-block">
+                    wafw00f -o resultado.txt https://exemplo.com
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SEÇÃO WAF - WAFS DETECTÁVEIS
+         ======================================== -->
+
+    <section class="section waf-section">
+        <h2 class="section-title" data-i18n="waf-title">WAFs Detectáveis</h2>
+        <p class="section-subtitle" data-i18n="waf-subtitle">WAFW00F pode identificar mais de 35 diferentes tipos de WAF</p>
+        
+        <div class="cards-grid">
+            <div class="card">
+                <div class="card-icon">☁️</div>
+                <h3>Cloudflare</h3>
+                <p data-i18n="waf-desc">WAF em nuvem mais popular do mundo</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">🛡️</div>
+                <h3>AWS WAF</h3>
+                <p data-i18n="waf-desc">Firewall gerenciado pela Amazon Web Services</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">🔐</div>
+                <h3>Akamai</h3>
+                <p data-i18n="waf-desc">Plataforma de entrega e segurança de conteúdo</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">🌐</div>
+                <h3>ModSecurity</h3>
+                <p data-i18n="waf-desc">WAF open-source baseado em Apache</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">💼</div>
+                <h3>F5 BIG-IP</h3>
+                <p data-i18n="waf-desc">Solução enterprise de segurança</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">🔒</div>
+                <h3>Imperva</h3>
+                <p data-i18n="waf-desc">Proteção avançada de aplicações web</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">⚙️</div>
+                <h3>Nginx</h3>
+                <p data-i18n="waf-desc">Servidor web com WAF integrado</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">🛡️</div>
+                <h3>Sucuri</h3>
+                <p data-i18n="waf-desc">Proteção cloud para sites WordPress</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         FOOTER
+         ======================================== -->
+
+    <footer>
+        <p data-i18n="footer-text">
+            © 2025 WAFW00F. Desenvolvido com ❤️ para a comunidade de segurança
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

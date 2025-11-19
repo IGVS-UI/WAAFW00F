@@ -1,0 +1,151 @@
+body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+        background: linear-gradient(to right, rgb(10, 14, 39),  rgb(30, 38, 90),rgb(71, 82, 153), rgb(178, 189, 255,0.8));
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 90vh;
+}
+
+.container {
+    max-width: 400px;
+        max-height: 400px;
+        padding: 30px;
+        opacity: 0.95;
+        background-color: #fffffffa ;
+        border-radius: 8px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        text-align: center;
+}
+
+input[type="email"],
+input[type="password"] {
+    width: calc(100% - 22px);
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+button {
+    width: 100%;
+        padding: 10px 20px;
+        background-color: #002750;
+        color: white;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        font-size: 16px;
+        transition: 0.3s;
+}
+
+button:hover {
+    background-color: #3581d3;
+        transform: translateY(-2px);
+}
+
+.message {
+    color: red;
+    margin-top: 15px;
+}
+
+a {
+    color: #007bff;
+    text-decoration: none;
+    margin-top: 20px;
+    display: block;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+ .google-login {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  width: 50PX;
+  height: 50PX;
+  position: relative;
+  left: 50%;
+}
+
+.google-btn {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: none;
+  background: #fff;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.google-btn img {
+  width: 24px;
+  height: 24px;
+}
+
+.google-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.3);
+}
+
+
+.github-login {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  width: 68PX;
+  height: 68PX;
+  position: relative;
+  top: -80px;
+  left: 33%;
+ 
+}
+
+
+.github-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid rgba(0,0,0,0.1);
+  background-color: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: all 0.2s ease;
+  position: relative;
+  top: 10px;
+}
+
+
+.github-btn img {
+  width: 35px;
+  height: 35px;
+}
+
+
+.github-btn:hover {
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transform: translateY(-2px);
+}
+
+
+.or{
+    color: #acacac;
+    font-size: 20px;
+}
+
+.ai{
+  color: #acacac;
+  font-size: 15px;
+  position: relative;
+  top: -60px;
+  left: 0px;
+}
